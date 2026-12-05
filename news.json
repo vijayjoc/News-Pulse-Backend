@@ -1,0 +1,62 @@
+[
+  {
+    "id": "local-news-1",
+    "title": "How clean energy is changing the way cities plan for the future",
+    "description": "A sample fallback briefing about renewable energy, urban planning and the transition to more sustainable infrastructure.",
+    "image": "",
+    "url": "",
+    "source": "NewsPulse Sample Desk",
+    "publishedAt": "2026-01-15T08:00:00Z",
+    "category": "environment"
+  },
+  {
+    "id": "local-news-2",
+    "title": "Why cybersecurity skills matter in a connected world",
+    "description": "A sample explainer on digital safety, secure software and the growing importance of cybersecurity awareness.",
+    "image": "",
+    "url": "",
+    "source": "NewsPulse Sample Desk",
+    "publishedAt": "2026-01-14T08:00:00Z",
+    "category": "technology"
+  },
+  {
+    "id": "local-news-3",
+    "title": "The science behind better sleep and daily productivity",
+    "description": "A sample science briefing exploring healthy routines, sleep research and everyday performance.",
+    "image": "",
+    "url": "",
+    "source": "NewsPulse Sample Desk",
+    "publishedAt": "2026-01-13T08:00:00Z",
+    "category": "science"
+  },
+  {
+    "id": "local-news-4",
+    "title": "Small businesses are adapting to a digital-first economy",
+    "description": "A sample business story about online services, digital payments and changing customer expectations.",
+    "image": "",
+    "url": "",
+    "source": "NewsPulse Sample Desk",
+    "publishedAt": "2026-01-12T08:00:00Z",
+    "category": "business"
+  },
+  {
+    "id": "local-news-5",
+    "title": "The next generation of technology is being shaped by AI",
+    "description": "A sample technology briefing about artificial intelligence, responsible innovation and practical applications.",
+    "image": "",
+    "url": "",
+    "source": "NewsPulse Sample Desk",
+    "publishedAt": "2026-01-11T08:00:00Z",
+    "category": "technology"
+  },
+  {
+    "id": "local-news-6",
+    "title": "How communities are making sports more accessible",
+    "description": "A sample sports feature about local participation, inclusive facilities and community programmes.",
+    "image": "",
+    "url": "",
+    "source": "NewsPulse Sample Desk",
+    "publishedAt": "2026-01-10T08:00:00Z",
+    "category": "sports"
+  }
+]

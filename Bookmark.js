@@ -1,0 +1,1 @@
+import mongoose from "mongoose";export default mongoose.model("Bookmark",new mongoose.Schema({user:mongoose.Schema.Types.ObjectId,articleId:String,title:String,description:String,image:String,url:String,source:String,publishedAt:String,category:String},{timestamps:true}));
